@@ -7,7 +7,7 @@ Este proyecto genera un CFDI 4.0 de tipo Ingreso a partir de un JSON de entrada,
 
 ## Instalación
 1. Clona o descarga el proyecto.
-2. Coloca el archivo `cfdi.json` en la carpeta `input/` con la estructura indicada.
+2. Coloca el archivo `entrada.json` en la carpeta `input/` con la estructura indicada.
 3. Descarga el XSD del SAT y colócalo en `schema/cfdv40.xsd` (o déjalo vacío para omitir validación).
 
 ## Ejecución
